@@ -1,0 +1,10 @@
+/.build/
+/Packages/
+/*.xcodeproj/
+/*.xcworkspace/
+xcuserdata/
+DerivedData/
+.swiftpm/
+.DS_Store
+Pods/
+*.xcuserstate
